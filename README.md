@@ -1,8 +1,6 @@
-# Demo
-
-https://github.com/user-attachments/assets/6528e7bd-558e-4c83-80c0-c30512c2ed50
-
 # Patungan
+
+<img width="1728" height="1084" alt="Screenshot 2026-12-02 at 21 32 51" src="https://github.com/user-attachments/assets/a33c247c-e7fe-438a-bcc6-a5e2ab52c5cc" />
 
 **Split a group food order straight from the chat.** Paste the WhatsApp group order (or scan screenshots of it, or the receipt) and Patungan works out who pays what: slang, cancellations, shared items, fees and discounts included.
 
