@@ -1,0 +1,13 @@
+from typing import Protocol
+
+
+class ModelClient(Protocol):
+    """What ReadingService needs from a model backend. Tests use a fake; production uses OllamaClient."""
+
+    model: str
+    raw_mode: bool | None
+
+    async def ensure_ready(self) -> None: ...
+    async def generate_json(self, prompt: str, schema: dict) -> dict: ...
+    async def status(self) -> tuple[bool, str | None]: ...
+    async def aclose(self) -> None: ...

@@ -1,0 +1,18 @@
+chat      result   details
+core-01   wrong    7.1s  people ['Andi', 'Budi', 'Caca', 'everyone'] vs ['Andi', 'Budi', 'Caca']; andi subtotal Rp25.000 vs Rp55.000; budi subtotal Rp24.000 vs Rp46.000; caca subtotal Rp22.000 vs Rp52.000; everyone subtotal Rp90.000 vs Rp0
+core-02   wrong    6.9s  andi subtotal Rp44.000 vs Rp22.000; budi subtotal Rp36.000 vs Rp18.000; caca subtotal Rp36.000 vs Rp18.000
+core-03   exact    5.3s  
+core-04   wrong    6.7s  hana subtotal Rp25.000 vs Rp32.000; indra subtotal Rp45.000 vs Rp52.000; joko subtotal Rp0 vs Rp7.000; unpriced items for ['hana', 'indra', 'joko'] vs []
+core-05   wrong    5.0s  kiki subtotal Rp40.000 vs Rp20.000
+edge-01   exact    4.0s  
+edge-02   wrong    4.1s  sasa subtotal Rp8.500 vs Rp17.000; tono subtotal Rp8.500 vs Rp17.000
+edge-03   wrong    4.6s  uli subtotal Rp95.000 vs Rp45.000; vino subtotal Rp45.000 vs Rp50.000
+edge-04   wrong    5.0s  xena subtotal Rp85.000 vs Rp60.000; yogi subtotal Rp60.000 vs Rp10.000
+edge-05   wrong    20.7s  adit subtotal Rp60.000 vs Rp30.000
+edge-06   exact    3.2s  
+edge-07   exact    1.4s  
+edge-08   wrong    4.6s  oki subtotal Rp36.000 vs Rp24.000
+edge-09   wrong    12.3s  rani subtotal Rp8.000 vs Rp33.000; sigit subtotal Rp39.000 vs Rp31.000
+edge-10   wrong    6.1s  tari subtotal Rp3.280.000 vs Rp405.000; umar subtotal Rp2.080.000 vs Rp410.000; vera subtotal Rp3.040.000 vs Rp400.000
+
+Exact: 4 of 15  (core: chats 01-05, edge: 01-10)

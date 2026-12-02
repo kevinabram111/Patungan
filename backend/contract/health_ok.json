@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "model": "Supa-AI/gemma2-9b-cpt-sahabatai-v1-instruct:q4_k_m",
+  "modelReady": true,
+  "promptVersion": "v3",
+  "schemaVersion": 1,
+  "rawMode": true,
+  "detail": null
+}

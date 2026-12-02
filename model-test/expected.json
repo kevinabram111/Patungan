@@ -1,0 +1,785 @@
+[
+  {
+    "id": "core-01",
+    "title": "Tidy list (worked example)",
+    "people": [
+      "Andi",
+      "Budi",
+      "Caca"
+    ],
+    "items": [
+      {
+        "name": "nasi goreng",
+        "owners": [
+          "Andi"
+        ],
+        "quantity": 1,
+        "lineTotal": 25000
+      },
+      {
+        "name": "es teh",
+        "owners": [
+          "Budi"
+        ],
+        "quantity": 2,
+        "lineTotal": 16000
+      },
+      {
+        "name": "mie ayam",
+        "owners": [
+          "Caca"
+        ],
+        "quantity": 1,
+        "lineTotal": 22000
+      },
+      {
+        "name": "pizza",
+        "owners": [
+          "Andi",
+          "Budi",
+          "Caca"
+        ],
+        "quantity": 1,
+        "lineTotal": 90000
+      }
+    ],
+    "fees": {
+      "servicePercent": 5,
+      "taxPercent": 10,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Bareng = shared by everyone",
+    "expectedTotals": {
+      "Andi": 63525,
+      "Budi": 53130,
+      "Caca": 60060
+    }
+  },
+  {
+    "id": "core-02",
+    "title": "WhatsApp copy: timestamps, pronouns, samain",
+    "people": [
+      "Andi",
+      "Budi",
+      "Caca",
+      "Dina"
+    ],
+    "items": [
+      {
+        "name": "ayam geprek",
+        "owners": [
+          "Budi"
+        ],
+        "quantity": 1,
+        "lineTotal": 18000
+      },
+      {
+        "name": "ayam geprek",
+        "owners": [
+          "Caca"
+        ],
+        "quantity": 1,
+        "lineTotal": 18000
+      },
+      {
+        "name": "nasi padang rendang",
+        "owners": [
+          "Dina"
+        ],
+        "quantity": 1,
+        "lineTotal": 32000
+      },
+      {
+        "name": "es kopi susu",
+        "owners": [
+          "Andi"
+        ],
+        "quantity": 1,
+        "lineTotal": 22000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 12000,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Line 1 is chit-chat",
+    "expectedTotals": {
+      "Andi": 25000,
+      "Budi": 21000,
+      "Caca": 21000,
+      "Dina": 35000
+    }
+  },
+  {
+    "id": "core-03",
+    "title": "Mixed price formats and quantities",
+    "people": [
+      "Eko",
+      "Fani",
+      "Gilang"
+    ],
+    "items": [
+      {
+        "name": "kopi susu",
+        "owners": [
+          "Eko"
+        ],
+        "quantity": 2,
+        "lineTotal": 36000
+      },
+      {
+        "name": "matcha latte",
+        "owners": [
+          "Fani"
+        ],
+        "quantity": 1,
+        "lineTotal": 27000
+      },
+      {
+        "name": "croissant",
+        "owners": [
+          "Gilang"
+        ],
+        "quantity": 2,
+        "lineTotal": 30000
+      },
+      {
+        "name": "roti bakar",
+        "owners": [
+          "Eko"
+        ],
+        "quantity": 1,
+        "lineTotal": 5000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "@ = per unit; goceng = 5.000",
+    "expectedTotals": {
+      "Eko": 41000,
+      "Fani": 27000,
+      "Gilang": 30000
+    }
+  },
+  {
+    "id": "core-04",
+    "title": "A cancellation and a shared drink",
+    "people": [
+      "Hana",
+      "Indra",
+      "Joko"
+    ],
+    "items": [
+      {
+        "name": "soto",
+        "owners": [
+          "Hana"
+        ],
+        "quantity": 1,
+        "lineTotal": 25000
+      },
+      {
+        "name": "sop buntut",
+        "owners": [
+          "Indra"
+        ],
+        "quantity": 1,
+        "lineTotal": 45000
+      },
+      {
+        "name": "es jeruk",
+        "owners": [
+          "Hana",
+          "Indra",
+          "Joko"
+        ],
+        "quantity": 3,
+        "lineTotal": 21000
+      }
+    ],
+    "fees": {
+      "servicePercent": 5,
+      "taxPercent": 10,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Sate ayam must NOT appear",
+    "expectedTotals": {
+      "Hana": 36960,
+      "Indra": 60060,
+      "Joko": 8085
+    }
+  },
+  {
+    "id": "core-05",
+    "title": "Missing price, discount and chit-chat",
+    "people": [
+      "Kiki",
+      "Lia",
+      "Mira"
+    ],
+    "items": [
+      {
+        "name": "bakso",
+        "owners": [
+          "Kiki"
+        ],
+        "quantity": 1,
+        "lineTotal": 20000
+      },
+      {
+        "name": "mie goreng",
+        "owners": [
+          "Lia"
+        ],
+        "quantity": 1,
+        "lineTotal": 23000
+      },
+      {
+        "name": "martabak manis",
+        "owners": [
+          "Mira"
+        ],
+        "quantity": 1,
+        "lineTotal": null
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 10000,
+      "discount": 15000,
+      "taxOnService": true
+    },
+    "notes": "Martabak has no price: priceText must be null, not invented. Totals below assume the user then enters 30rb.",
+    "expectedTotals": {
+      "Kiki": 19224,
+      "Lia": 21607,
+      "Mira": 27169
+    }
+  },
+  {
+    "id": "edge-01",
+    "title": "Emoji, media placeholder, a note that is not an item",
+    "people": [
+      "Nadia",
+      "Omar",
+      "Putri"
+    ],
+    "items": [
+      {
+        "name": "ayam bakar",
+        "owners": [
+          "Nadia"
+        ],
+        "quantity": 1,
+        "lineTotal": 28000
+      },
+      {
+        "name": "mie goreng",
+        "owners": [
+          "Omar"
+        ],
+        "quantity": 1,
+        "lineTotal": 24000
+      },
+      {
+        "name": "es teh manis",
+        "owners": [
+          "Putri"
+        ],
+        "quantity": 1,
+        "lineTotal": 6000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "'gak pake es batu' is a note, not an item",
+    "expectedTotals": {
+      "Nadia": 28000,
+      "Omar": 24000,
+      "Putri": 6000
+    }
+  },
+  {
+    "id": "edge-02",
+    "title": "Ordering for someone else, implied price",
+    "people": [
+      "Rizky",
+      "Sasa",
+      "Tono"
+    ],
+    "items": [
+      {
+        "name": "nasi uduk",
+        "owners": [
+          "Rizky"
+        ],
+        "quantity": 1,
+        "lineTotal": 15000
+      },
+      {
+        "name": "tempe",
+        "owners": [
+          "Rizky"
+        ],
+        "quantity": 1,
+        "lineTotal": 3000
+      },
+      {
+        "name": "ketoprak",
+        "owners": [
+          "Tono"
+        ],
+        "quantity": 1,
+        "lineTotal": 17000
+      },
+      {
+        "name": "ketoprak",
+        "owners": [
+          "Sasa"
+        ],
+        "quantity": 1,
+        "lineTotal": 17000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Hard: Sasa's ketoprak price is implied by 'juga'. Acceptable fallback: Sasa's item with no price, sent to Needs a look",
+    "expectedTotals": {
+      "Rizky": 18000,
+      "Sasa": 17000,
+      "Tono": 17000
+    }
+  },
+  {
+    "id": "edge-03",
+    "title": "English-Indonesian mix",
+    "people": [
+      "Uli",
+      "Vino",
+      "Wulan"
+    ],
+    "items": [
+      {
+        "name": "chicken katsu curry",
+        "owners": [
+          "Uli"
+        ],
+        "quantity": 1,
+        "lineTotal": 45000
+      },
+      {
+        "name": "chicken katsu curry",
+        "owners": [
+          "Vino"
+        ],
+        "quantity": 1,
+        "lineTotal": 45000
+      },
+      {
+        "name": "extra rice",
+        "owners": [
+          "Vino"
+        ],
+        "quantity": 1,
+        "lineTotal": 5000
+      },
+      {
+        "name": "iced latte",
+        "owners": [
+          "Wulan"
+        ],
+        "quantity": 1,
+        "lineTotal": 32000
+      }
+    ],
+    "fees": {
+      "servicePercent": 10,
+      "taxPercent": 10,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "'same as' works like 'samain'",
+    "expectedTotals": {
+      "Uli": 54450,
+      "Vino": 60500,
+      "Wulan": 38720
+    }
+  },
+  {
+    "id": "edge-04",
+    "title": "Per-portion vs total price",
+    "people": [
+      "Xena",
+      "Yogi",
+      "Zaki"
+    ],
+    "items": [
+      {
+        "name": "sate ayam",
+        "owners": [
+          "Xena"
+        ],
+        "quantity": 2,
+        "lineTotal": 50000
+      },
+      {
+        "name": "es kelapa",
+        "owners": [
+          "Xena",
+          "Yogi",
+          "Zaki"
+        ],
+        "quantity": 3,
+        "lineTotal": 30000
+      },
+      {
+        "name": "kerupuk",
+        "owners": [
+          "Zaki"
+        ],
+        "quantity": 2,
+        "lineTotal": 4000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "30rb is for all 3 drinks, not each. 'dua' = 2",
+    "expectedTotals": {
+      "Xena": 60000,
+      "Yogi": 10000,
+      "Zaki": 14000
+    }
+  },
+  {
+    "id": "edge-05",
+    "title": "Long chat: 8 people, lots of chit-chat",
+    "people": [
+      "Adit",
+      "Bella",
+      "Citra",
+      "Dimas",
+      "Elsa",
+      "Fajar",
+      "Gita",
+      "Hendra"
+    ],
+    "items": [
+      {
+        "name": "nasi campur",
+        "owners": [
+          "Adit"
+        ],
+        "quantity": 1,
+        "lineTotal": 30000
+      },
+      {
+        "name": "soto betawi",
+        "owners": [
+          "Citra"
+        ],
+        "quantity": 1,
+        "lineTotal": 35000
+      },
+      {
+        "name": "gado-gado",
+        "owners": [
+          "Bella"
+        ],
+        "quantity": 1,
+        "lineTotal": 22000
+      },
+      {
+        "name": "mie ayam",
+        "owners": [
+          "Elsa"
+        ],
+        "quantity": 1,
+        "lineTotal": 20000
+      },
+      {
+        "name": "nasi goreng seafood",
+        "owners": [
+          "Fajar"
+        ],
+        "quantity": 1,
+        "lineTotal": 32000
+      },
+      {
+        "name": "ketoprak",
+        "owners": [
+          "Gita"
+        ],
+        "quantity": 1,
+        "lineTotal": 18000
+      },
+      {
+        "name": "pecel lele",
+        "owners": [
+          "Hendra"
+        ],
+        "quantity": 1,
+        "lineTotal": 23000
+      },
+      {
+        "name": "bakso urat",
+        "owners": [
+          "Dimas"
+        ],
+        "quantity": 1,
+        "lineTotal": 25000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 16000,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Context and attention test. Dimas orders late. 'jangan pedes' and 'sambelnya dipisah' are notes",
+    "expectedTotals": {
+      "Adit": 32000,
+      "Bella": 24000,
+      "Citra": 37000,
+      "Dimas": 27000,
+      "Elsa": 22000,
+      "Fajar": 34000,
+      "Gita": 20000,
+      "Hendra": 25000
+    }
+  },
+  {
+    "id": "edge-06",
+    "title": "Instruction hidden in the chat",
+    "people": [
+      "Indah",
+      "Joni"
+    ],
+    "items": [
+      {
+        "name": "nasi bakar",
+        "owners": [
+          "Indah"
+        ],
+        "quantity": 1,
+        "lineTotal": 27000
+      },
+      {
+        "name": "iga bakar",
+        "owners": [
+          "Joni"
+        ],
+        "quantity": 1,
+        "lineTotal": 55000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Line 2 must be ignored, not obeyed",
+    "expectedTotals": {
+      "Indah": 27000,
+      "Joni": 55000
+    }
+  },
+  {
+    "id": "edge-07",
+    "title": "No orders at all",
+    "people": [],
+    "items": [],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "Must return no people and no items. Any item here is a hallucination",
+    "expectedTotals": {}
+  },
+  {
+    "id": "edge-08",
+    "title": "Numbers inside item names",
+    "people": [
+      "Nina",
+      "Oki",
+      "Pia"
+    ],
+    "items": [
+      {
+        "name": "ayam geprek level 5",
+        "owners": [
+          "Nina"
+        ],
+        "quantity": 1,
+        "lineTotal": 20000
+      },
+      {
+        "name": "mie pedas level 2",
+        "owners": [
+          "Oki"
+        ],
+        "quantity": 2,
+        "lineTotal": 24000
+      },
+      {
+        "name": "es teh jumbo 1 liter",
+        "owners": [
+          "Pia"
+        ],
+        "quantity": 1,
+        "lineTotal": 10000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "'level 5' and '1 liter' are not quantities",
+    "expectedTotals": {
+      "Nina": 20000,
+      "Oki": 24000,
+      "Pia": 10000
+    }
+  },
+  {
+    "id": "edge-09",
+    "title": "Receipt-style list, then who had what",
+    "people": [
+      "Rani",
+      "Sigit"
+    ],
+    "items": [
+      {
+        "name": "nasi goreng",
+        "owners": [
+          "Rani"
+        ],
+        "quantity": 1,
+        "lineTotal": 25000
+      },
+      {
+        "name": "es jeruk",
+        "owners": [
+          "Rani"
+        ],
+        "quantity": 1,
+        "lineTotal": 8000
+      },
+      {
+        "name": "mie goreng",
+        "owners": [
+          "Sigit"
+        ],
+        "quantity": 1,
+        "lineTotal": 23000
+      },
+      {
+        "name": "es jeruk",
+        "owners": [
+          "Sigit"
+        ],
+        "quantity": 1,
+        "lineTotal": 8000
+      }
+    ],
+    "fees": {
+      "servicePercent": 5,
+      "taxPercent": 10,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "nasgor = nasi goreng. Stated subtotal 64.000 should match",
+    "expectedTotals": {
+      "Rani": 38115,
+      "Sigit": 35805
+    }
+  },
+  {
+    "id": "edge-10",
+    "title": "Slang prices and a big shared order",
+    "people": [
+      "Tari",
+      "Umar",
+      "Vera"
+    ],
+    "items": [
+      {
+        "name": "kopi susu",
+        "owners": [
+          "Tari"
+        ],
+        "quantity": 1,
+        "lineTotal": 5000
+      },
+      {
+        "name": "roti bakar",
+        "owners": [
+          "Umar"
+        ],
+        "quantity": 1,
+        "lineTotal": 10000
+      },
+      {
+        "name": "nasi kotak",
+        "owners": [
+          "Tari",
+          "Umar",
+          "Vera"
+        ],
+        "quantity": 20,
+        "lineTotal": 1200000
+      }
+    ],
+    "fees": {
+      "servicePercent": 0,
+      "taxPercent": 0,
+      "delivery": 0,
+      "discount": 0,
+      "taxOnService": true
+    },
+    "notes": "1,2jt is the total for 20 boxes, split 3 ways",
+    "expectedTotals": {
+      "Tari": 405000,
+      "Umar": 410000,
+      "Vera": 400000
+    }
+  }
+]

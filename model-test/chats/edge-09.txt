@@ -1,0 +1,9 @@
+Pesanan:
+- Nasi goreng 25.000
+- Mie goreng 23.000
+- Es jeruk 2 x 8.000
+Subtotal 64.000
+Service 5% / PB1 10%
+
+Rani: nasgor sama 1 es jeruk
+Sigit: mie goreng + es jeruk

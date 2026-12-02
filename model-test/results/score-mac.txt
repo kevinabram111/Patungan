@@ -1,0 +1,18 @@
+chat      result   details
+core-01   ERROR    Streamed response may contain sensitive or unsafe content
+core-02   ERROR    Streamed response may contain sensitive or unsafe content
+core-03   exact    4.7s  
+core-04   wrong    4.9s  hana subtotal Rp32.333 vs Rp32.000; indra subtotal Rp47.333 vs Rp52.000; joko subtotal Rp2.333 vs Rp7.000; unpriced items for ['hana', 'indra'] vs []
+core-05   wrong    3.8s  service None vs 0; delivery 0 vs 10000
+edge-01   exact    3.5s  
+edge-02   wrong    3.5s  sasa subtotal Rp8.500 vs Rp17.000; tono subtotal Rp8.500 vs Rp17.000
+edge-03   wrong    3.2s  uli subtotal Rp22.500 vs Rp45.000; vino subtotal Rp27.500 vs Rp50.000; wulan subtotal Rp0 vs Rp32.000
+edge-04   wrong    3.7s  xena subtotal Rp35.000 vs Rp60.000; zaki subtotal Rp12.000 vs Rp14.000
+edge-05   wrong    9.1s  people ['Adit', 'Citra', 'Bella', 'Elsa', 'Fajar', 'Gita', 'Dimas'] vs ['Adit', 'Bella', 'Citra', 'Dimas', 'Elsa', 'Fajar', 'Gita', 'Hendra']; adit subtotal Rp15.000 vs Rp30.000; citra subtotal Rp50.000 vs Rp35.000; service None vs 0; tax None vs 0; delivery 0 vs 16000
+edge-06   wrong    2.8s  indah subtotal Rp13.500 vs Rp27.000; joni subtotal Rp68.500 vs Rp55.000
+edge-07   exact    0.8s  
+edge-08   exact    3.6s  
+edge-09   exact    4.0s  
+edge-10   wrong    3.9s  umar subtotal Rp400.000 vs Rp410.000; unpriced items for ['umar'] vs []
+
+Exact: 5 of 15  (core: chats 01-05, edge: 01-10)

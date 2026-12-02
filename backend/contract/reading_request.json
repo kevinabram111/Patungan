@@ -1,0 +1,10 @@
+{
+  "requestId": "6F1C2A9E-core-04",
+  "lines": [
+    {"number": 1, "sender": "Hana", "text": "aku sate ayam 30rb"},
+    {"number": 2, "sender": "Indra", "text": "aku sop buntut 45rb"},
+    {"number": 3, "sender": "Hana", "text": "eh ga jadi sate, ganti soto 25rb"},
+    {"number": 4, "sender": "Joko", "text": "es jeruk 3 buat kita bertiga @7rb"},
+    {"number": 5, "sender": "Indra", "text": "total nanti tambah service 5% sama pajak 10% ya"}
+  ]
+}

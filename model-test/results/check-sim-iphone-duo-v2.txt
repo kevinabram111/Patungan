@@ -1,0 +1,4 @@
+prompt: v2
+availability: available
+supportsLocale(id_ID): false
+supportedLanguages (24): da-Latn-DK, de-Latn-DE, en-Latn-AU, en-Latn-GB, en-Latn-IN, en-Latn-US, es-Latn-419, es-Latn-ES, es-Latn-US, fr-Latn-CA, fr-Latn-FR, it-Latn-IT, ja-Jpan-JP, ko-Kore-KR, nb-Latn-NO, nl-Latn-NL, pt-Latn-BR, pt-Latn-PT, sv-Latn-SE, tr-Latn-TR, vi-Latn-VN, zh-Hans-CN, zh-Hant-HK, zh-Hant-TW

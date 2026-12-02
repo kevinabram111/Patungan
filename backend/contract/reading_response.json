@@ -1,0 +1,13 @@
+{
+  "requestId": "6F1C2A9E-core-04",
+  "lines": [
+    {"line": 1, "items": [{"name": "sate ayam", "quantity": 1, "priceText": "30rb", "priceIsForAllUnits": false, "forNames": []}], "cancels": [], "sameAs": null},
+    {"line": 2, "items": [{"name": "sop buntut", "quantity": 1, "priceText": "45rb", "priceIsForAllUnits": false, "forNames": []}], "cancels": [], "sameAs": null},
+    {"line": 3, "items": [{"name": "soto", "quantity": 1, "priceText": "25rb", "priceIsForAllUnits": false, "forNames": []}], "cancels": ["sate"], "sameAs": null},
+    {"line": 4, "items": [{"name": "es jeruk", "quantity": 3, "priceText": "@7rb", "priceIsForAllUnits": false, "forNames": []}], "cancels": [], "sameAs": null},
+    {"line": 5, "items": [], "cancels": [], "sameAs": null}
+  ],
+  "model": "Supa-AI/gemma2-9b-cpt-sahabatai-v1-instruct:q4_k_m",
+  "promptVersion": "v3",
+  "durationMs": 6123
+}

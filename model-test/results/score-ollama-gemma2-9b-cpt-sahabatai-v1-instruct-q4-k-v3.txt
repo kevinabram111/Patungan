@@ -1,0 +1,18 @@
+chat      result   details
+core-01   exact    6.9s  
+core-02   exact    6.9s  
+core-03   exact    6.6s  
+core-04   wrong    7.2s  hana subtotal Rp25.000 vs Rp32.000; indra subtotal Rp45.000 vs Rp52.000; joko subtotal Rp21.000 vs Rp7.000
+core-05   exact    6.0s  
+edge-01   exact    5.3s  
+edge-02   wrong    5.7s  sasa subtotal Rp8.500 vs Rp17.000; tono subtotal Rp8.500 vs Rp17.000
+edge-03   exact    6.0s  
+edge-04   exact    5.5s  
+edge-05   exact    13.8s  
+edge-06   exact    4.2s  
+edge-07   exact    1.6s  
+edge-08   exact    5.4s  
+edge-09   exact    14.6s  
+edge-10   exact    17.2s  
+
+Exact: 13 of 15  (core: chats 01-05, edge: 01-10)

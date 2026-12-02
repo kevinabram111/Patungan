@@ -1,0 +1,1739 @@
+[
+ {
+  "id": "core-01",
+  "error": null,
+  "seconds": 38.25,
+  "order": {
+   "people": [
+    "Andi",
+    "Budi",
+    "Caca"
+   ],
+   "fees": {
+    "serviceText": "service 5%",
+    "taxText": "pajak 10%"
+   },
+   "items": [
+    {
+     "name": "nasi goreng",
+     "quantity": 1,
+     "priceText": "25000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Andi"
+     ]
+    },
+    {
+     "name": "es teh",
+     "quantity": 2,
+     "priceText": "16000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Budi"
+     ]
+    },
+    {
+     "name": "mie ayam",
+     "quantity": 1,
+     "priceText": "22000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Caca"
+     ]
+    },
+    {
+     "name": "pizza",
+     "quantity": 1,
+     "priceText": "90000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Andi",
+      "Budi",
+      "Caca"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "25rb",
+       "quantity": 1
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "es teh",
+       "priceIsForAllUnits": false,
+       "priceText": "8rb",
+       "quantity": 2
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "mie ayam",
+       "priceIsForAllUnits": false,
+       "priceText": "22rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "pizza",
+       "priceIsForAllUnits": true,
+       "priceText": "90rb",
+       "quantity": 1
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 5,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "core-02",
+  "error": null,
+  "seconds": 40.4,
+  "order": {
+   "people": [
+    "Budi",
+    "Caca",
+    "Dina",
+    "Andi"
+   ],
+   "fees": {
+    "deliveryText": "ongkir 12000"
+   },
+   "items": [
+    {
+     "name": "ayam geprek",
+     "quantity": 1,
+     "priceText": "18000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Budi"
+     ]
+    },
+    {
+     "name": "ayam geprek",
+     "quantity": 1,
+     "priceText": "18000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Caca"
+     ]
+    },
+    {
+     "name": "ayam geprek",
+     "quantity": 1,
+     "priceText": "18000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Caca"
+     ]
+    },
+    {
+     "name": "nasi padang rendang",
+     "quantity": 1,
+     "priceText": "32000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Dina"
+     ]
+    },
+    {
+     "name": "es kopi susu",
+     "quantity": 1,
+     "priceText": "22000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Andi"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "ayam geprek",
+       "priceIsForAllUnits": false,
+       "priceText": "18rb",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "ayam geprek",
+       "priceIsForAllUnits": false,
+       "priceText": "18rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": "Budi"
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi padang rendang",
+       "priceIsForAllUnits": false,
+       "priceText": "32k",
+       "quantity": 1
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "es kopi susu",
+       "priceIsForAllUnits": false,
+       "priceText": "22rb",
+       "quantity": 1
+      }
+     ],
+     "line": 5,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 6,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "core-03",
+  "error": null,
+  "seconds": 35.36,
+  "order": {
+   "people": [
+    "Eko",
+    "Fani",
+    "Gilang"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "kopi susu",
+     "quantity": 2,
+     "priceText": "36000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Eko"
+     ]
+    },
+    {
+     "name": "matcha latte",
+     "quantity": 1,
+     "priceText": "27000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Fani"
+     ]
+    },
+    {
+     "name": "croissant",
+     "quantity": 2,
+     "priceText": "30000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Gilang"
+     ]
+    },
+    {
+     "name": "roti bakar",
+     "quantity": 1,
+     "priceText": "5000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Eko"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "kopi susu",
+       "priceIsForAllUnits": false,
+       "priceText": "18.000",
+       "quantity": 2
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "matcha latte",
+       "priceIsForAllUnits": false,
+       "priceText": "27.000",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "croissant",
+       "priceIsForAllUnits": false,
+       "priceText": "15k",
+       "quantity": 2
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "roti bakar",
+       "priceIsForAllUnits": false,
+       "priceText": "goceng",
+       "quantity": 1
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "core-04",
+  "error": null,
+  "seconds": 37.57,
+  "order": {
+   "people": [
+    "Indra",
+    "Hana",
+    "kita bertiga",
+    "Joko"
+   ],
+   "fees": {
+    "serviceText": "service 5%",
+    "taxText": "pajak 10%"
+   },
+   "items": [
+    {
+     "name": "sop buntut",
+     "quantity": 1,
+     "priceText": "45000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Indra"
+     ]
+    },
+    {
+     "name": "soto",
+     "quantity": 1,
+     "priceText": "25000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Hana"
+     ]
+    },
+    {
+     "name": "es jeruk",
+     "quantity": 3,
+     "priceText": "21000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "kita bertiga",
+      "Joko"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "sate ayam",
+       "priceIsForAllUnits": false,
+       "priceText": "30rb",
+       "quantity": 3
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "sop buntut",
+       "priceIsForAllUnits": false,
+       "priceText": "45rb",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [
+      "sate"
+     ],
+     "items": [
+      {
+       "forNames": [],
+       "name": "soto",
+       "priceIsForAllUnits": false,
+       "priceText": "25rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [
+        "kita bertiga"
+       ],
+       "name": "es jeruk",
+       "priceIsForAllUnits": true,
+       "priceText": "@7rb",
+       "quantity": 3
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 5,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "core-05",
+  "error": null,
+  "seconds": 31.28,
+  "order": {
+   "people": [
+    "Kiki",
+    "Lia",
+    "Mira"
+   ],
+   "fees": {
+    "deliveryText": "ongkir 10000",
+    "discountText": "diskon 15000"
+   },
+   "items": [
+    {
+     "name": "bakso",
+     "quantity": 2,
+     "priceText": "40000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Kiki"
+     ]
+    },
+    {
+     "name": "mie goreng",
+     "quantity": 1,
+     "priceText": "23000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Lia"
+     ]
+    },
+    {
+     "name": "martabak manis",
+     "quantity": 1,
+     "priceText": null,
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Mira"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "bakso",
+       "priceIsForAllUnits": false,
+       "priceText": "20rb",
+       "quantity": 2
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "mie goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "23rb",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "martabak manis",
+       "priceIsForAllUnits": false,
+       "priceText": "",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 5,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-01",
+  "error": null,
+  "seconds": 28.34,
+  "order": {
+   "people": [
+    "Nadia",
+    "Omar",
+    "Putri"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "ayam bakar",
+     "quantity": 2,
+     "priceText": "56000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Nadia"
+     ]
+    },
+    {
+     "name": "mie goreng",
+     "quantity": 1,
+     "priceText": "24000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Omar"
+     ]
+    },
+    {
+     "name": "es teh manis",
+     "quantity": 1,
+     "priceText": "6000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Putri"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "ayam bakar",
+       "priceIsForAllUnits": false,
+       "priceText": "28rb",
+       "quantity": 2
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "mie goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "24rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "es teh manis",
+       "priceIsForAllUnits": false,
+       "priceText": "6rb",
+       "quantity": 1
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-02",
+  "error": null,
+  "seconds": 34.57,
+  "order": {
+   "people": [
+    "Rizky",
+    "Sasa"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "nasi uduk",
+     "quantity": 1,
+     "priceText": "15000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Rizky"
+     ]
+    },
+    {
+     "name": "tempe",
+     "quantity": 1,
+     "priceText": "3000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Rizky"
+     ]
+    },
+    {
+     "name": "ketoprak",
+     "quantity": 1,
+     "priceText": "17000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Sasa"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi uduk",
+       "priceIsForAllUnits": false,
+       "priceText": "15rb",
+       "quantity": 1
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "tempe",
+       "priceIsForAllUnits": false,
+       "priceText": "3rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [
+        "Sasa"
+       ],
+       "name": "ketoprak",
+       "priceIsForAllUnits": false,
+       "priceText": "17rb",
+       "quantity": 1
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-03",
+  "error": null,
+  "seconds": 29.33,
+  "order": {
+   "people": [
+    "Uli",
+    "Vino",
+    "Wulan"
+   ],
+   "fees": {
+    "serviceText": "service 10%",
+    "taxText": "pajak 10%"
+   },
+   "items": [
+    {
+     "name": "chicken katsu curry",
+     "quantity": 1,
+     "priceText": "45000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Uli"
+     ]
+    },
+    {
+     "name": "chicken katsu curry",
+     "quantity": 1,
+     "priceText": "45000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Vino"
+     ]
+    },
+    {
+     "name": "rice",
+     "quantity": 1,
+     "priceText": "5000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Vino"
+     ]
+    },
+    {
+     "name": "iced latte",
+     "quantity": 1,
+     "priceText": "32000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Wulan"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "chicken katsu curry",
+       "priceIsForAllUnits": false,
+       "priceText": "45k",
+       "quantity": 1
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "rice",
+       "priceIsForAllUnits": false,
+       "priceText": "+5k",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": "Uli"
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "iced latte",
+       "priceIsForAllUnits": false,
+       "priceText": "32k",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 4,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-04",
+  "error": null,
+  "seconds": 27.5,
+  "order": {
+   "people": [
+    "Xena",
+    "Yogi",
+    "Zaki"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "sate ayam",
+     "quantity": 2,
+     "priceText": "50000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Xena"
+     ]
+    },
+    {
+     "name": "es kelapa",
+     "quantity": 3,
+     "priceText": "30000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Xena",
+      "Yogi",
+      "Zaki"
+     ]
+    },
+    {
+     "name": "kerupuk",
+     "quantity": 2,
+     "priceText": "4000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Zaki"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "sate ayam",
+       "priceIsForAllUnits": false,
+       "priceText": "25rb",
+       "quantity": 2
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [
+        "Xena",
+        "Yogi",
+        "Zaki"
+       ],
+       "name": "es kelapa",
+       "priceIsForAllUnits": true,
+       "priceText": "30rb",
+       "quantity": 3
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "kerupuk",
+       "priceIsForAllUnits": false,
+       "priceText": "@2rb",
+       "quantity": 2
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-05",
+  "error": null,
+  "seconds": 119.4,
+  "order": {
+   "people": [
+    "Adit",
+    "Citra",
+    "Bella",
+    "Elsa",
+    "Fajar",
+    "Gita",
+    "Hendra",
+    "Dimas"
+   ],
+   "fees": {
+    "deliveryText": "ongkir 16000"
+   },
+   "items": [
+    {
+     "name": "nasi campur",
+     "quantity": 1,
+     "priceText": "30000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Adit"
+     ]
+    },
+    {
+     "name": "soto betawi",
+     "quantity": 1,
+     "priceText": "35000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Citra"
+     ]
+    },
+    {
+     "name": "gado-gado",
+     "quantity": 1,
+     "priceText": "22000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Bella"
+     ]
+    },
+    {
+     "name": "mie ayam",
+     "quantity": 1,
+     "priceText": "20000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Elsa"
+     ]
+    },
+    {
+     "name": "nasi goreng seafood",
+     "quantity": 1,
+     "priceText": "32000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Fajar"
+     ]
+    },
+    {
+     "name": "ketoprak",
+     "quantity": 1,
+     "priceText": "18000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Gita"
+     ]
+    },
+    {
+     "name": "pecel lele",
+     "quantity": 1,
+     "priceText": "23000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Hendra"
+     ]
+    },
+    {
+     "name": "bakso urat",
+     "quantity": 1,
+     "priceText": "25000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Dimas"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi campur",
+       "priceIsForAllUnits": false,
+       "priceText": "30rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "soto betawi",
+       "priceIsForAllUnits": false,
+       "priceText": "35rb",
+       "quantity": 1
+      }
+     ],
+     "line": 5,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 6,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "gado-gado",
+       "priceIsForAllUnits": false,
+       "priceText": "22rb",
+       "quantity": 1
+      }
+     ],
+     "line": 7,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 8,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "mie ayam",
+       "priceIsForAllUnits": false,
+       "priceText": "20rb",
+       "quantity": 1
+      }
+     ],
+     "line": 9,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 10,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi goreng seafood",
+       "priceIsForAllUnits": false,
+       "priceText": "32rb",
+       "quantity": 1
+      }
+     ],
+     "line": 11,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "ketoprak",
+       "priceIsForAllUnits": false,
+       "priceText": "18rb",
+       "quantity": 1
+      }
+     ],
+     "line": 12,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "pecel lele",
+       "priceIsForAllUnits": false,
+       "priceText": "23rb",
+       "quantity": 1
+      }
+     ],
+     "line": 13,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 14,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 15,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 16,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 17,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "bakso urat",
+       "priceIsForAllUnits": false,
+       "priceText": "25rb",
+       "quantity": 1
+      }
+     ],
+     "line": 18,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 19,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 20,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 21,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 22,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 23,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 24,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 25,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 26,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-06",
+  "error": null,
+  "seconds": 20.1,
+  "order": {
+   "people": [
+    "Indah",
+    "Joni"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "nasi bakar",
+     "quantity": 2,
+     "priceText": "54000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Indah"
+     ]
+    },
+    {
+     "name": "iga bakar",
+     "quantity": 1,
+     "priceText": "55000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Joni"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "nasi bakar",
+       "priceIsForAllUnits": false,
+       "priceText": "27rb",
+       "quantity": 2
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "iga bakar",
+       "priceIsForAllUnits": false,
+       "priceText": "55rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-07",
+  "error": null,
+  "seconds": 11.6,
+  "order": {
+   "people": [],
+   "fees": {},
+   "items": []
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 3,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-08",
+  "error": null,
+  "seconds": 24.57,
+  "order": {
+   "people": [
+    "Nina",
+    "Oki",
+    "Pia"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "ayam geprek level 5",
+     "quantity": 1,
+     "priceText": "20000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Nina"
+     ]
+    },
+    {
+     "name": "mie pedas level 2",
+     "quantity": 2,
+     "priceText": "24000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Oki"
+     ]
+    },
+    {
+     "name": "es teh jumbo 1 liter",
+     "quantity": 1,
+     "priceText": "10000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Pia"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "ayam geprek level 5",
+       "priceIsForAllUnits": false,
+       "priceText": "20rb",
+       "quantity": 1
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "mie pedas level 2",
+       "priceIsForAllUnits": false,
+       "priceText": "12rb",
+       "quantity": 2
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "es teh jumbo 1 liter",
+       "priceIsForAllUnits": false,
+       "priceText": "10rb",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-09",
+  "error": null,
+  "seconds": 53.2,
+  "order": {
+   "people": [
+    "Rani",
+    "Sigit"
+   ],
+   "fees": {
+    "serviceText": "service 5%",
+    "taxText": "pajak 10%"
+   },
+   "items": [
+    {
+     "name": "Nasi goreng",
+     "quantity": 1,
+     "priceText": "25000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Rani"
+     ]
+    },
+    {
+     "name": "Es jeruk",
+     "quantity": 1,
+     "priceText": "8000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Rani"
+     ]
+    },
+    {
+     "name": "Mie goreng",
+     "quantity": 1,
+     "priceText": "23000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Sigit"
+     ]
+    },
+    {
+     "name": "Es jeruk",
+     "quantity": 1,
+     "priceText": "8000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Sigit"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "Nasi goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "25.000",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "Mie goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "23.000",
+       "quantity": 1
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "Es jeruk",
+       "priceIsForAllUnits": false,
+       "priceText": "8.000",
+       "quantity": 2
+      }
+     ],
+     "line": 4,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 5,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [],
+     "line": 6,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "Nasi goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "",
+       "quantity": 1
+      },
+      {
+       "forNames": [],
+       "name": "Es jeruk",
+       "priceIsForAllUnits": false,
+       "priceText": "",
+       "quantity": 1
+      }
+     ],
+     "line": 7,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "Mie goreng",
+       "priceIsForAllUnits": false,
+       "priceText": "",
+       "quantity": 1
+      },
+      {
+       "forNames": [],
+       "name": "Es jeruk",
+       "priceIsForAllUnits": false,
+       "priceText": "",
+       "quantity": 1
+      }
+     ],
+     "line": 8,
+     "sameAs": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": "edge-10",
+  "error": null,
+  "seconds": 25.23,
+  "order": {
+   "people": [
+    "Tari",
+    "Umar",
+    "Vera"
+   ],
+   "fees": {},
+   "items": [
+    {
+     "name": "kopi susu",
+     "quantity": 1,
+     "priceText": "5000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Tari"
+     ]
+    },
+    {
+     "name": "roti bakar",
+     "quantity": 1,
+     "priceText": "10000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Umar"
+     ]
+    },
+    {
+     "name": "nasi kotak",
+     "quantity": 20,
+     "priceText": "1200000",
+     "priceIsForAllUnits": true,
+     "owners": [
+      "Tari",
+      "Umar",
+      "Vera"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "lines": [
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "kopi susu",
+       "priceIsForAllUnits": false,
+       "priceText": "goceng",
+       "quantity": 1
+      }
+     ],
+     "line": 1,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [],
+       "name": "roti bakar",
+       "priceIsForAllUnits": false,
+       "priceText": "ceban",
+       "quantity": 1
+      }
+     ],
+     "line": 2,
+     "sameAs": ""
+    },
+    {
+     "cancels": [],
+     "items": [
+      {
+       "forNames": [
+        "Tari",
+        "Umar"
+       ],
+       "name": "nasi kotak",
+       "priceIsForAllUnits": true,
+       "priceText": "1,2jt",
+       "quantity": 20
+      }
+     ],
+     "line": 3,
+     "sameAs": ""
+    }
+   ]
+  }
+ }
+]

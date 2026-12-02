@@ -1,0 +1,28 @@
+[project]
+name = "patungan-backend"
+version = "0.1.0"
+description = "Reads Indonesian group-order chats line by line with a local model (Sahabat-AI via Ollama) for the Patungan iOS app."
+readme = "README.md"
+authors = [
+    { name = "Kevin Abram", email = "kevinabram1000@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.165.0",
+    "httpx>=0.28.1",
+    "pydantic-settings>=2.16.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.uv]
+package = false            # A plain app, run with `uv run fastapi dev app/main.py`.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"

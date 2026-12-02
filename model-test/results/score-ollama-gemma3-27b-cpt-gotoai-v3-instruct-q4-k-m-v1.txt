@@ -1,0 +1,18 @@
+chat      result   details
+core-01   exact    22.9s  
+core-02   exact    22.6s  
+core-03   exact    23.6s  
+core-04   wrong    19.7s  hana subtotal Rp25.000 vs Rp32.000; indra subtotal Rp45.000 vs Rp52.000
+core-05   wrong    19.0s  kiki subtotal Rp40.000 vs Rp20.000
+edge-01   exact    18.6s  
+edge-02   wrong    19.8s  sasa subtotal Rp8.500 vs Rp17.000; tono subtotal Rp8.500 vs Rp17.000
+edge-03   wrong    19.7s  vino subtotal Rp5.000 vs Rp50.000
+edge-04   exact    22.3s  
+edge-05   exact    54.9s  
+edge-06   exact    21.4s  
+edge-07   exact    5.6s  
+edge-08   exact    28.2s  
+edge-09   wrong    49.0s  rani subtotal Rp61.000 vs Rp33.000; sigit subtotal Rp51.000 vs Rp31.000; unpriced items for ['sigit'] vs []
+edge-10   exact    28.1s  
+
+Exact: 10 of 15  (core: chats 01-05, edge: 01-10)

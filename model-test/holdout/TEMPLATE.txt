@@ -1,0 +1,10 @@
+[21/11/26 12.01] Andi: guys pesen makan siang yuk
+[21/11/26 12.02] Budi: aku nasi goreng 25rb
+[21/11/26 12.03] Caca: es teh 2 ya @5rb
+[21/11/26 12.03] Andi: martabak 60rb buat bertiga
+[21/11/26 12.05] Budi: ongkir 12rb, service 5%
+=== expected ===
+Budi: nasi goreng | 1 | 25rb
+Caca: es teh | 2 | @5rb
+Andi, Budi, Caca: martabak | 1 | 60rb
+fees: service 5%, ongkir 12rb
