@@ -1,6 +1,6 @@
 # Demo
 
-https://github.com/user-attachments/assets/453e1a88-1007-476d-8dd7-c4badd84c325
+https://github.com/user-attachments/assets/6528e7bd-558e-4c83-80c0-c30512c2ed50
 
 # Patungan
 
